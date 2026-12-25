@@ -1,11 +1,11 @@
 class Agentelegraph < Formula
   desc "Lightweight local Streamable HTTP MCP broker for peer-to-peer messaging across interactive AI coding agent sessions"
   homepage "https://github.com/nhooey/agentelegraph"
-  version "0.2.0"
+  version "0.2.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/nhooey/agentelegraph/releases/download/v0.2.0/agentelegraph-aarch64-apple-darwin.tar.xz"
-      sha256 "e7a79a601b46ca4fd801790682291df69e0b035f769675843e09c94bb9f11341"
+      url "https://github.com/nhooey/agentelegraph/releases/download/v0.2.1/agentelegraph-aarch64-apple-darwin.tar.xz"
+      sha256 "94a5c8280332bbc31fa02399e88c6f5ccf6d1482f4f216936ebf969782bd5945"
     end
   end
   license "MIT"
